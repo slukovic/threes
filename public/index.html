@@ -9,11 +9,16 @@
         <link rel="icon" href="favicon.ico"/>
         <meta charset="utf-8">
         <link rel="stylesheet" href="style.css" type="text/css" media="screen" />
+        <link rel="stylesheet" href="mods/mods.css" type="text/css" media="screen" />
     </head>
 
     <body style="padding: 0; margin: 0; background-color: #fafafa;">
         <div id="device"> </div>
         <script type="text/javascript" src="./Threes.js"></script>
+        <!-- Local mods (src/mods/): must load after Threes.js, before the game starts -->
+        <script type="text/javascript" src="./mods/common.js"></script>
+        <script type="text/javascript" src="./mods/undo.js"></script>
+        <script type="text/javascript" src="./mods/crystal-ball.js"></script>
 
         <div class="clear"></div>
         <div id="buttons" class="buttons">

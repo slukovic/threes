@@ -10,6 +10,7 @@
     "test": "node --test",
     "repro": "node tools/repro.mjs",
     "repro:original": "node tools/repro.mjs --original",
+    "check:mods": "node tools/check-mods.mjs",
     "deobfuscate": "node tools/deobfuscate.mjs"
   },
   "devDependencies": {
