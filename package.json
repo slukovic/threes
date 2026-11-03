@@ -1,0 +1,25 @@
+{
+  "name": "threes-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local, readable and fixed build of the Threes web game",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "start:original": "node tools/serve.mjs --original",
+    "test": "node --test",
+    "repro": "node tools/repro.mjs",
+    "repro:original": "node tools/repro.mjs --original",
+    "deobfuscate": "node tools/deobfuscate.mjs"
+  },
+  "devDependencies": {
+    "@babel/generator": "^8.0.6",
+    "@babel/parser": "^8.0.8",
+    "@babel/traverse": "^8.0.7",
+    "@babel/types": "^8.0.8",
+    "prettier": "^3.9.10"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
